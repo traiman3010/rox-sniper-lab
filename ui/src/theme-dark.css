@@ -1,0 +1,39 @@
+/* Dark mode palette (owner, 14 Dec 2026). Loaded last; :root[data-theme] outranks the
+ * :root blocks of style.css / workbench.css. Literal colors live in theme-colors.css. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --ink: #dbe4f0;
+  --ink-soft: #a9b6c8;
+  --ink-faint: #8593a8;
+  --muted: #8593a8;
+  --bg: #0f1520;
+  --paper: #161e2b;
+  --surface: #1b2433;
+  --blue: #4a7fcc;
+  --blue-deep: #6b9be0;
+  --blue-soft: #1d2b42;
+  --title-a: #1c2638;
+  --title-b: #223049;
+  --line: #33425a;
+  --line-soft: #253247;
+  --gold: #d9a441;
+  --goldline: #8a6d2a;
+  --gold-soft: #2e2615;
+  --warn: #e0a84a;
+  --green: #2e9363;
+  --green-soft: #15291f;
+  --shadow: 0 2px 8px rgb(0 0 0 / 0.35);
+}
+:root[data-theme="dark"] img {
+  /* Item icons keep their colors; just take the glare off. */
+  filter: brightness(0.92);
+}
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+.wb-theme-toggle {
+  min-width: 36px;
+  justify-content: center;
+}

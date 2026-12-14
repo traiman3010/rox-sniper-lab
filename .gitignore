@@ -1,0 +1,14 @@
+# Public repo: code only (owner, 14 Dec 2026).
+node_modules/
+dist/
+dist-*/
+dist.bak-*/
+.vite/
+*.tsbuildinfo
+*.bak-*
+# Character data from game syncs, game-client tables and icons
+/data/
+/engine/research/
+/engine/references/
+/training/runs/
+/archive/
